@@ -1,3 +1,17 @@
+## 1.1.3 (2026-11-30)
+
+### Dependency updates
+
+- update dependency se.bjurr.violations:violations-lib to v3.0.4 (#28) ([bccf9](https://github.com/tomasbjerre/violation-comments-to-gitea-command-line/commit/bccf93193ba93b4) renovate[bot])  
+- update dependency gradle to v9.9.3 (#27) ([fd14d](https://github.com/tomasbjerre/violation-comments-to-gitea-command-line/commit/fd14deee5c6f170) renovate[bot])  
+- update dependency gradle to v9.9.2 (#25) ([78770](https://github.com/tomasbjerre/violation-comments-to-gitea-command-line/commit/787700aafe05aaa) renovate[bot])  
+- update gitea/gitea docker tag to v28.4.0 (#26) ([21673](https://github.com/tomasbjerre/violation-comments-to-gitea-command-line/commit/216737af1de7697) renovate[bot])  
+- update dependency tools.jackson.core:jackson-databind to v3.3.0 (#24) ([23851](https://github.com/tomasbjerre/violation-comments-to-gitea-command-line/commit/23851c31ef3c40b) renovate[bot])  
+- update dependency gradle to v9.9.1 (#23) ([37806](https://github.com/tomasbjerre/violation-comments-to-gitea-command-line/commit/37806ea63561e34) renovate[bot])  
+- update dependency gradle to v9.9.0 (#22) ([6dd58](https://github.com/tomasbjerre/violation-comments-to-gitea-command-line/commit/6dd58bbf520aaf7) renovate[bot])  
+- update gitea/gitea docker tag to v28.3.0 (#21) ([c8d51](https://github.com/tomasbjerre/violation-comments-to-gitea-command-line/commit/c8d513358251c29) renovate[bot])  
+- update dependency se.bjurr.violations:violation-comments-lib to v1.111.3 (#20) ([cf895](https://github.com/tomasbjerre/violation-comments-to-gitea-command-line/commit/cf895cf90c7654f) renovate[bot])  
+- update plugin se.bjurr.gradle.bundle-command-shadow to v2.4.5 (#19) ([b7981](https://github.com/tomasbjerre/violation-comments-to-gitea-command-line/commit/b7981a717ef9793) renovate[bot])  
 ## 1.1.2 (2026-10-28)
 
 ### Dependency updates
